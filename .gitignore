@@ -1,0 +1,15 @@
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# Ambiente
+.env
+backend/.env
+frontend/.env
+certs/
+*.pem
+
+# SO / editor
+.DS_Store
+*.log
